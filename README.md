@@ -51,7 +51,3 @@ The dataset used is `2-multiplegradesdataset.csv`.
 File: 2-multiplegradesdataset.csv
 
 Source: educational dataset for regression practice
-
-📌 Note
-
-This project demonstrates a complete machine learning workflow, from data preprocessing and visualization to model training, evaluation, and prediction.
