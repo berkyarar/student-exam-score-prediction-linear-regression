@@ -49,5 +49,3 @@ The dataset used is `2-multiplegradesdataset.csv`.
 📂 Dataset
 
 File: 2-multiplegradesdataset.csv
-
-Source: educational dataset for regression practice
