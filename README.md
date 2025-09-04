@@ -54,4 +54,4 @@ Source: educational dataset for regression practice
 
 📌 Note
 
-This project is for educational purposes and demonstrates a simple ML workflow from preprocessing to evaluation.
+This project demonstrates a complete machine learning workflow, from data preprocessing and visualization to model training, evaluation, and prediction.
